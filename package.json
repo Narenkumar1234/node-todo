@@ -1,0 +1,23 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "todo app to learn node js",
+  "homepage": "https://github.com/Narenkumar1234/node-todo#readme",
+  "bugs": {
+    "url": "https://github.com/Narenkumar1234/node-todo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Narenkumar1234/node-todo.git"
+  },
+  "license": "ISC",
+  "author": "Narenkumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
